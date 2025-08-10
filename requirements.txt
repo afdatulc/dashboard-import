@@ -1,0 +1,9 @@
+Flask
+Werkzeug
+joblib
+numpy
+pandas
+scikit-learn
+tensorflow-cpu
+statsmodels
+openpyxl
